@@ -17,10 +17,7 @@ pkgs.mkShell {
 
     echo "=========================================================="
     echo " Demo 2: Prolamování Wi-Fi (WPA2-PSK 4-way handshake)"
-    echo " Předmět: 4IZ112 - FIS VŠE"
     echo "=========================================================="
-    echo ""
-    echo "Užitečné příkazy pro demonstraci:"
     echo ""
     echo " 1) Zjištění názvu WiFi interface"
     echo "    ip add"
